@@ -28,8 +28,11 @@
     <None Include="wwwroot\resources\lib\bootstrap-ecommerce-uikit\ui-ecommerce\sass\ui-assets\helpers\.DS_Store" />
   </ItemGroup>
 
+<<<<<<< HEAD
   <ItemGroup>
     <Folder Include="Views\Cliente\" />
   </ItemGroup>
 
+=======
+>>>>>>> ccdc19f (Dia 16)
 </Project>

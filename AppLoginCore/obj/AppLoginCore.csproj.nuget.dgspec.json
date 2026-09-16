@@ -1,6 +1,7 @@
 {
   "format": 1,
   "restore": {
+<<<<<<< HEAD
     "C:\\Users\\3mtec\\Desktop\\okok\\AppLoginCore\\AppLoginCore\\AppLoginCore.csproj": {}
   },
   "projects": {
@@ -12,6 +13,19 @@
         "projectPath": "C:\\Users\\3mtec\\Desktop\\okok\\AppLoginCore\\AppLoginCore\\AppLoginCore.csproj",
         "packagesPath": "C:\\Users\\3mtec\\.nuget\\packages\\",
         "outputPath": "C:\\Users\\3mtec\\Desktop\\okok\\AppLoginCore\\AppLoginCore\\obj\\",
+=======
+    "C:\\Users\\3mtec\\Desktop\\aulabala\\AppLoginCore\\AppLoginCore\\AppLoginCore.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\3mtec\\Desktop\\aulabala\\AppLoginCore\\AppLoginCore\\AppLoginCore.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\3mtec\\Desktop\\aulabala\\AppLoginCore\\AppLoginCore\\AppLoginCore.csproj",
+        "projectName": "AppLoginCore",
+        "projectPath": "C:\\Users\\3mtec\\Desktop\\aulabala\\AppLoginCore\\AppLoginCore\\AppLoginCore.csproj",
+        "packagesPath": "C:\\Users\\3mtec\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\3mtec\\Desktop\\aulabala\\AppLoginCore\\AppLoginCore\\obj\\",
+>>>>>>> ccdc19f (Dia 16)
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

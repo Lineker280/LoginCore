@@ -1,6 +1,10 @@
 using AppLoginCore.Libraries.Filtro;
 using AppLoginCore.Libraries.Login;
 using AppLoginCore.Models;
+<<<<<<< HEAD
+=======
+using AppLoginCore.Models.Constant;
+>>>>>>> ccdc19f (Dia 16)
 using AppLoginCore.Repository.Contract;
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
@@ -64,6 +68,21 @@ namespace AppLoginCore.Controllers
         {
             return View();
         }
+<<<<<<< HEAD
+=======
+        public IActionResult Cadastrar()
+        {
+            return View();
+        }
+        [HttpPost]
+        public IActionResult Cadastrar([FromForm] Cliente cliente)
+        {
+            cliente.Situacao = SituacaoConstant.Ativo;
+
+            _clienteRepository.Cadastrar(cliente);
+            return RedirectToAction(nameof(Cadastrar));
+        }
+>>>>>>> ccdc19f (Dia 16)
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
